@@ -17,7 +17,7 @@ As new devices are added I will see what classifications are required.
 - `Nxx` - Power Domain
     - `0`xx - AC/DC
     - `1`xx - DC/DC
-    - `2`xx - DC/AC9
+    - `2`xx - DC/AC
     - `3`xx to `8`xx - <u>Unassigned</u>
     - `9`xx - Other / Mixed
 
@@ -46,6 +46,12 @@ As new devices are added I will see what classifications are required.
         - x`33` - Buck-Boost
         - x`37` to `38` - <u>Unassigned</u>
         - x`39` - OTHER
+
+    - x`4`x - PMICs
+        - x`41` - Battery Chargers
+        - x`42` - Battery Protection
+        - x`43` to x`48` - <u>Unassigned</u>
+        - x`49` - OTHER
     
     - x`9`x - Mixed Technologies
         - x`91` - Solar Energy Harvester

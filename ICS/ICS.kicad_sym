@@ -1085,6 +1085,24 @@
 					(type none)
 				)
 			)
+			(pin power_in line
+				(at -2.54 20.32 270)
+				(length 5.08)
+				(name "VCCA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin input line
 				(at -13.97 -10.16 0)
 				(length 5.08)
@@ -1248,7 +1266,7 @@
 				)
 			)
 			(pin power_in line
-				(at -1.27 -20.32 90)
+				(at -2.54 -20.32 90)
 				(length 5.08)
 				(name "GND"
 					(effects
@@ -1266,7 +1284,7 @@
 				)
 			)
 			(pin power_in line
-				(at 1.27 -20.32 90)
+				(at 0 -20.32 90)
 				(length 5.08)
 				(name "GND"
 					(effects
@@ -1276,6 +1294,24 @@
 					)
 				)
 				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 2.54 -20.32 90)
+				(length 5.08)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1384,24 +1420,6 @@
 					)
 				)
 				(number "19"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -2.54 20.32 270)
-				(length 5.08)
-				(name "VCCA"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "20"
 					(effects
 						(font
 							(size 1.27 1.27)
