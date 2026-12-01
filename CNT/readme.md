@@ -22,6 +22,7 @@ mechanical connectors have used the `NNN` digits to classify the mechanical fami
         - `12`x - Header, Pin strip
         - `13`x - Terminal Block (Screw)
         - `14`x - Flywire (No physical connector, just PTH)
+        - `15`x - Banana
 
     - `2`xx - Generic Wire-to-board
         - `20`x - <u>Unassigned</u>

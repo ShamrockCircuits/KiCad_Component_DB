@@ -1,0 +1,335 @@
+(footprint "FTP-CNT-0014"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Banana Jack, Female Socket, Horz, Black")
+	(tags "Banana Jack, Female Socket, Horz, Black")
+	(property "Reference" "REF**"
+		(at 0 -7.16 0)
+		(layer "F.SilkS")
+		(uuid "60351d34-b321-4afd-89f4-2d4932662ffe")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+				(bold yes)
+			)
+		)
+	)
+	(property "Value" "VAL"
+		(at 0 4.92 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "59be01b7-7626-42d2-aea6-631640be241f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a5790d96-37a4-4940-8824-7f0deb6e8347")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ec234041-8266-4513-b479-3b3483718257")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -13.7 -6.2)
+		(end -13.7 -5.7)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "01ae9007-17f1-46a0-968f-5098954734db")
+	)
+	(fp_line
+		(start -13.7 -6.2)
+		(end -13.7 6.2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "917f1458-7ba3-4ed2-9411-58eb17828222")
+	)
+	(fp_line
+		(start -13.7 -6.2)
+		(end 5.7 -6.2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c5380342-407a-474c-b258-332ce7371c8c")
+	)
+	(fp_line
+		(start 5.7 6.2)
+		(end -13.7 6.2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "74cb7c62-c48e-4193-87a4-b88f2fe7e09f")
+	)
+	(fp_line
+		(start 5.7 6.2)
+		(end 5.7 -6.2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0aabc4c3-dd5e-4fc8-acfd-a0d80333e48c")
+	)
+	(fp_line
+		(start -28.05 -5.7)
+		(end -28.05 5.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "543bb1f9-ddb7-459c-b651-dff1d957c6b7")
+	)
+	(fp_line
+		(start -28.05 -5.7)
+		(end -13.7 -5.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "61ff3d04-c676-43d0-8c2f-859e4e6820db")
+	)
+	(fp_line
+		(start -28.05 5.7)
+		(end -13.7 5.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b54feb58-3996-420c-a477-36268e0fa61a")
+	)
+	(fp_line
+		(start -13.7 -6.2)
+		(end -13.7 -5.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3575fd97-c10f-4bc6-9e7f-c20375d65d48")
+	)
+	(fp_line
+		(start -13.7 5.7)
+		(end -13.7 6.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f229aefd-aca3-4815-afb7-7672fe5df30b")
+	)
+	(fp_line
+		(start 5.7 -6.2)
+		(end -13.7 -6.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e2f0a653-7fdc-4dbb-a5e8-ffc3845a0c57")
+	)
+	(fp_line
+		(start 5.7 -6.2)
+		(end 5.7 6.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5adaded7-70d3-4f80-961d-2485289c4647")
+	)
+	(fp_line
+		(start 5.7 6.2)
+		(end -13.7 6.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b9446c15-2b82-46b3-ad15-4bdd6f21bd49")
+	)
+	(fp_line
+		(start -27.85 -5.5)
+		(end -13.5 -5.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "cb5a64bf-3eef-4dfe-9a4d-d38e74fd12d9")
+	)
+	(fp_line
+		(start -27.85 5.5)
+		(end -27.85 -5.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "fc66b79a-fcc0-4cca-8724-bd5b40dd2fe7")
+	)
+	(fp_line
+		(start -13.5 -6)
+		(end 5.5 -6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "e86e91d0-7bad-4304-b1f7-443801b1c42c")
+	)
+	(fp_line
+		(start -13.5 -5.5)
+		(end -13.5 -6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "9143ef68-30f1-456a-9382-5df4b7ad56c3")
+	)
+	(fp_line
+		(start -13.5 5.5)
+		(end -27.85 5.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "c7205b6e-c360-4c01-b487-33700a655c60")
+	)
+	(fp_line
+		(start -13.5 5.5)
+		(end -13.5 6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "4a40be55-fbd2-4402-a83a-eef37b15dc87")
+	)
+	(fp_line
+		(start 5.5 -6)
+		(end 5.5 6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "349fb823-19a6-4acd-9766-30f615309ab3")
+	)
+	(fp_line
+		(start 5.5 6)
+		(end -13.5 6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "d080b1c1-3dd7-4bc0-a0b7-beeee14c6971")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -7.571 0 180)
+		(layer "F.Fab")
+		(uuid "b61cc3d4-f9fb-48f0-8a2f-d8736ff7ec22")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 3.5 3.5)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fb0c48cf-975b-40f8-889d-0864e2cabdb6")
+	)
+	(pad "M" thru_hole circle
+		(at -6.36 -5.08)
+		(size 1.8 1.8)
+		(drill 1.2)
+		(property pad_prop_mechanical)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5ed55242-a1ff-4e94-86bc-445a7f1b58d3")
+	)
+	(pad "M" thru_hole circle
+		(at -6.36 5.08)
+		(size 1.8 1.8)
+		(drill 1.2)
+		(property pad_prop_mechanical)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "aefc0c6f-4798-4fd8-98a4-a5f0d7c94b40")
+	)
+	(pad "M" thru_hole circle
+		(at 3.8 -5.08)
+		(size 1.8 1.8)
+		(drill 1.2)
+		(property pad_prop_mechanical)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b74ad202-0098-4c8a-93c4-f628a52b6987")
+	)
+	(pad "M" thru_hole circle
+		(at 3.8 5.08)
+		(size 1.8 1.8)
+		(drill 1.2)
+		(property pad_prop_mechanical)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a12fd78c-234c-4666-8568-f26058028bdd")
+	)
+	(embedded_fonts no)
+	(model "${KICAD_USER_CUSTOM_LIB}/CNT/CNT.step/Cliff_FCR7350B.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
