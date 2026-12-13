@@ -28,7 +28,8 @@ mechanical connectors have used the `NNN` digits to classify the mechanical fami
         - `20`x - <u>Unassigned</u>
 
     - `3`xx - RF (SMA, MMCX, BNC)
-        - `30`x - <u>Unassigned</u>
+        - `30`x - BNC
+        - `39`x - Other
 
     - `4`xx - Modular I/O Connectors (RJxx, DBxx, ect)
         - `40`x - <u>Unassigned</u>
